@@ -1,13 +1,11 @@
 module html-to-markdown.go
 
-go 1.23.0
-
-toolchain go1.24.0
+go 1.25.0
 
 require (
 	github.com/PuerkitoBio/goquery v1.10.3
 	github.com/firecrawl/html-to-markdown v0.0.0-20250922154302-32a7ad4a22c3
-	golang.org/x/net v0.41.0
+	golang.org/x/net v0.55.0
 )
 
 require (
